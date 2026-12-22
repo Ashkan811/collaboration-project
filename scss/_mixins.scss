@@ -6,7 +6,9 @@
   justify-content: center;
   align-items: center;
 }
-
+@mixin flex-column {
+  flex-direction: column;
+}
 // Button
 @mixin button-style($bg-color, $text-color: white) {
   background-color: $bg-color;

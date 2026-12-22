@@ -2,6 +2,7 @@
 @use "mixins" as *;
 
 body {
+  @include flex-center;
   font-family: $font-family;
   color: $text-color;
   background: $background-color;
@@ -9,12 +10,14 @@ body {
 
 .card {
   @include flex-center;
-  width: percentage-width(1200, 1440);
+  @include flex-column;
+  width: $card-width;
   padding: px-to-rem(20);
 
   @include responsive(mobile) {
     width: 100%;
   }
+
 }
 
 .card-btn {
@@ -24,3 +27,4 @@ body {
     background-color: dark-color($primary-color);
   }
 }
+
