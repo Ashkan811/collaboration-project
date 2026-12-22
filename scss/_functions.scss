@@ -1,0 +1,14 @@
+// Convert pixels to rem
+@function px-to-rem($px) {
+  @return calc($px / 16) * 1rem;
+}
+
+// Calculate percentage
+@function percentage-width($width, $container) {
+  @return ($width / $container) * 100%;
+}
+
+// Darken color
+@function dark-color($color) {
+  @return darken($color, 10%);
+}

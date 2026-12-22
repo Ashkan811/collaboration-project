@@ -1,0 +1,33 @@
+@use "variables" as *;
+
+// Flexbox
+@mixin flex-center {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+// Button
+@mixin button-style($bg-color, $text-color: white) {
+  background-color: $bg-color;
+  color: $text-color;
+  padding: 10px 20px;
+  border: none;
+  border-radius: 5px;
+  cursor: pointer;
+}
+
+// Responsive design
+@mixin responsive($breakpoint) {
+  @if $breakpoint == tablet {
+    @media (max-width: $medium) {
+      @content;
+    }
+  }
+
+  @else if $breakpoint == mobile {
+    @media (max-width: $small) {
+      @content;
+    }
+  }
+}

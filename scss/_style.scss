@@ -1,0 +1,26 @@
+@use "variables" as *;
+@use "mixins" as *;
+
+body {
+  font-family: $font-family;
+  color: $text-color;
+  background: $background-color;
+}
+
+.card {
+  @include flex-center;
+  width: percentage-width(1200, 1440);
+  padding: px-to-rem(20);
+
+  @include responsive(mobile) {
+    width: 100%;
+  }
+}
+
+.card-btn {
+  @include button-style($primary-color);
+
+  &:hover {
+    background-color: dark-color($primary-color);
+  }
+}
